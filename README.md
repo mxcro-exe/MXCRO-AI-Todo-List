@@ -30,3 +30,52 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+# MXCRO AI Todo List
+
+Hero Banner
+
+Badges
+
+## Overview
+
+## Features
+
+## Screenshots
+
+## Demo
+
+## Tech Stack
+
+## Installation
+
+## Usage
+
+## Project Structure
+
+## Roadmap
+
+## Contributing
+
+## Security
+
+## License
+
+## Author
+
+## ✨ Features
+
+- AI-powered task management
+- Smart task organization
+- Daily, weekly & monthly reports
+- Analytics dashboard
+- Task priorities
+- Categories & labels
+- Search & filtering
+- Responsive UI
+- Dark & Light mode
+- Local data storage
+- Smooth animations
+- Fast performance
+
+- 
