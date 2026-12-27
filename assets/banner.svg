@@ -1,50 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="MXCRO AI Todo List: Smart task management and analytics">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="MXCRO AI Todo List Slate-900 Isometric Frontend Stack Architecture">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#160b2c"/>
-      <stop offset="0.55" stop-color="#32145b"/>
-      <stop offset="1" stop-color="#4a1d08"/>
+    <linearGradient id="slateBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#020617"/>
     </linearGradient>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fbbf24"/>
-      <stop offset="0.5" stop-color="#c084fc"/>
-      <stop offset="1" stop-color="#fb7185"/>
+    <linearGradient id="skyTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.14"/>
     </linearGradient>
-    <clipPath id="card"><rect width="1200" height="360" rx="28"/></clipPath>
+    <linearGradient id="cyanMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="indigoBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.65"/>
+    </pattern>
+    <clipPath id="slateClip"><rect width="1200" height="360" rx="18"/></clipPath>
   </defs>
   <style>
-    text { font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .float { animation: float 6s ease-in-out infinite; }
-    .late { animation-delay: -3s; }
-    .pulse { animation: pulse 3.2s ease-in-out infinite; transform-origin: center; }
-    @keyframes float { 50% { transform: translateY(-10px); } }
-    @keyframes pulse { 0%, 100% { opacity: 0.78; transform: scale(1); } 50% { opacity: 1; transform: scale(1.04); } }
-    @media (prefers-reduced-motion: reduce) { .float, .pulse { animation: none; } }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .lift { animation: layerLift 4s ease-in-out infinite; }
+    @keyframes layerLift { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @media (prefers-reduced-motion: reduce) { .lift { animation: none; } }
   </style>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="360" fill="url(#bg)"/>
-    <circle class="float" cx="1070" cy="48" r="155" fill="#f59e0b" opacity="0.16"/>
-    <circle class="float late" cx="770" cy="365" r="135" fill="#c084fc" opacity="0.14"/>
-    <circle class="float late" cx="45" cy="25" r="95" fill="#fb7185" opacity="0.13"/>
-  </g>
-  <text x="72" y="148" font-size="70" font-weight="800" fill="#ffffff">MXCRO <tspan fill="url(#ink)">AI Todo</tspan></text>
-  <text x="74" y="198" font-size="25" fill="#fde68a">Organize tasks smarter. Track progress clearly.</text>
-  <g font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle">
-    <rect x="74" y="238" width="148" height="40" rx="20" fill="#ffffff" opacity="0.12"/><text x="148" y="264">React 19 + TS</text>
-    <rect x="236" y="238" width="166" height="40" rx="20" fill="#ffffff" opacity="0.12"/><text x="319" y="264">Tailwind + Motion</text>
-    <rect x="416" y="238" width="168" height="40" rx="20" fill="#ffffff" opacity="0.12"/><text x="500" y="264">Recharts Reports</text>
-  </g>
-  <g transform="translate(990 182)">
-    <circle r="96" fill="#ffffff" opacity="0.06"/>
-    <circle r="76" fill="none" stroke="url(#ink)" stroke-width="3" stroke-opacity="0.45" stroke-dasharray="10 8"/>
-    <rect x="-46" y="-44" width="92" height="88" rx="16" fill="#1e1038" fill-opacity="0.88" stroke="url(#ink)" stroke-width="2.5"/>
-    <path d="M-28 -18 L-18 -8 L-2 -24" fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="8" y1="-16" x2="32" y2="-16" stroke="#e9d5ff" stroke-width="4" stroke-linecap="round"/>
-    <path d="M-28 8 L-18 18 L-2 2" fill="none" stroke="#c084fc" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="8" y1="10" x2="28" y2="10" stroke="#e9d5ff" stroke-width="4" stroke-linecap="round"/>
-    <rect x="-28" y="24" width="12" height="10" rx="3" fill="#fbbf24"/>
-    <rect x="-10" y="20" width="12" height="14" rx="3" fill="#c084fc"/>
-    <rect x="8" y="15" width="12" height="19" rx="3" fill="#fb7185"/>
-    <path class="pulse" d="M46 -58 L50 -46 L62 -42 L50 -38 L46 -26 L42 -38 L30 -42 L42 -46 Z" fill="#fbbf24"/>
+
+  <g clip-path="url(#slateClip)">
+    <rect width="1200" height="360" fill="url(#slateBg)"/>
+    <rect width="1200" height="360" fill="url(#dots)"/>
+    <rect width="1200" height="360" rx="18" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+    <!-- Left Developer Stack Header -->
+    <g transform="translate(52 46)">
+      <rect x="0" y="0" width="242" height="28" rx="6" fill="#1e293b" stroke="#334155"/>
+      <circle cx="15" cy="14" r="4" fill="#38bdf8"/>
+      <text x="27" y="18" font-size="11.5" font-weight="700" fill="#94a3b8" class="mono">PKG // mxcro-to-do-list</text>
+
+      <text x="0" y="88" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="-1">MXCRO AI Todo List</text>
+      <text x="2" y="124" font-size="18" font-weight="500" fill="#94a3b8">Modern React 19 + TypeScript 6 + Vite 8 Stack Scaffold</text>
+
+      <!-- Spec Grid Card -->
+      <rect x="0" y="154" width="520" height="114" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+      <line x1="173" y1="168" x2="173" y2="254" stroke="#1e293b"/>
+      <line x1="346" y1="168" x2="346" y2="254" stroke="#1e293b"/>
+
+      <text x="20" y="182" font-size="10.5" font-weight="700" fill="#38bdf8" class="mono">UI + CHARTS</text>
+      <text x="20" y="208" font-size="16" font-weight="700" fill="#f1f5f9">React 19.2</text>
+      <text x="20" y="232" font-size="13" fill="#94a3b8" class="mono">Recharts 3.9</text>
+      <text x="20" y="250" font-size="11.5" fill="#64748b" class="mono">Lucide 1.25</text>
+
+      <text x="193" y="182" font-size="10.5" font-weight="700" fill="#2dd4bf" class="mono">STYLE + MOTION</text>
+      <text x="193" y="208" font-size="16" font-weight="700" fill="#f1f5f9">Tailwind v4.3</text>
+      <text x="193" y="232" font-size="13" fill="#94a3b8" class="mono">Motion 12.42</text>
+      <text x="193" y="250" font-size="11.5" fill="#64748b" class="mono">darkMode: class</text>
+
+      <text x="366" y="182" font-size="10.5" font-weight="700" fill="#a5b4fc" class="mono">BUILD + LINT</text>
+      <text x="366" y="208" font-size="16" font-weight="700" fill="#f1f5f9">Vite 8.1</text>
+      <text x="366" y="232" font-size="13" fill="#94a3b8" class="mono">TypeScript 6.0</text>
+      <text x="366" y="250" font-size="11.5" fill="#64748b" class="mono">Oxlint 1.71</text>
+    </g>
+
+    <!-- Right Isometric Stacked Layer Diagram (Bottom to Top for True Occlusion) -->
+    <!-- Vertical Spine Axis Guide -->
+    <line x1="785" y1="54" x2="785" y2="318" stroke="#334155" stroke-dasharray="4 4" stroke-width="1"/>
+
+    <!-- Layer 1 (Base): Vite 8 + TypeScript 6 + Oxlint -->
+    <g>
+      <!-- Extruded 3D Side Edges -->
+      <polygon points="640,258 785,310 785,321 640,269" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+      <polygon points="785,310 930,258 930,269 785,321" fill="#1e1b4b" stroke="#6366f1" stroke-width="1"/>
+      <!-- Top Isometric Surface -->
+      <polygon points="785,206 930,258 785,310 640,258" fill="#131736" stroke="#818cf8" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="785,206 930,258 785,310 640,258" fill="url(#indigoBase)"/>
+      <text x="785" y="286" font-size="10.5" font-weight="800" fill="#c7d2fe" text-anchor="middle" class="mono">L1 // VITE 8.1 · TS 6.0</text>
+
+      <!-- Leader Line & Callout 1 -->
+      <line x1="930" y1="258" x2="978" y2="258" stroke="#818cf8" stroke-width="1.5"/>
+      <circle cx="930" cy="258" r="3" fill="#818cf8"/>
+      <rect x="978" y="227" width="184" height="62" rx="10" fill="#0b1120" stroke="#6366f1" stroke-opacity="0.7" stroke-width="1.2"/>
+      <text x="992" y="248" font-size="10" font-weight="700" fill="#a5b4fc" class="mono">TOOLING LAYER</text>
+      <text x="992" y="266" font-size="13.5" font-weight="700" fill="#f8fafc">Vite 8.1 + TS 6.0</text>
+      <text x="992" y="281" font-size="10.5" fill="#94a3b8" class="mono">Oxlint 1.71 checks</text>
+    </g>
+
+    <!-- Layer 2 (Middle): Tailwind CSS v4 + Framer Motion -->
+    <g>
+      <polygon points="640,184 785,236 785,247 640,195" fill="#134e4a" stroke="#14b8a6" stroke-width="1"/>
+      <polygon points="785,236 930,184 930,195 785,247" fill="#0f2f38" stroke="#14b8a6" stroke-width="1"/>
+      <polygon points="785,132 930,184 785,236 640,184" fill="#0a222d" stroke="#2dd4bf" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="785,132 930,184 785,236 640,184" fill="url(#cyanMid)"/>
+      <text x="785" y="212" font-size="10.5" font-weight="800" fill="#99f6e4" text-anchor="middle" class="mono">L2 // TAILWIND v4.3 · MOTION 12</text>
+
+      <!-- Leader Line & Callout 2 -->
+      <line x1="930" y1="184" x2="978" y2="184" stroke="#2dd4bf" stroke-width="1.5"/>
+      <circle cx="930" cy="184" r="3" fill="#2dd4bf"/>
+      <rect x="978" y="153" width="184" height="62" rx="10" fill="#0b1120" stroke="#14b8a6" stroke-opacity="0.7" stroke-width="1.2"/>
+      <text x="992" y="174" font-size="10" font-weight="700" fill="#5eead4" class="mono">DESIGN LAYER</text>
+      <text x="992" y="192" font-size="13.5" font-weight="700" fill="#f8fafc">Tailwind v4 + Motion</text>
+      <text x="992" y="207" font-size="10.5" fill="#94a3b8" class="mono">PostCSS + Lucide</text>
+    </g>
+
+    <!-- Layer 3 (Top): React 19 + Recharts 3 -->
+    <g class="lift">
+      <polygon points="640,110 785,162 785,173 640,121" fill="#0369a1" stroke="#38bdf8" stroke-width="1"/>
+      <polygon points="785,162 930,110 930,121 785,173" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+      <polygon points="785,58 930,110 785,162 640,110" fill="#082038" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="785,58 930,110 785,162 640,110" fill="url(#skyTop)"/>
+      <text x="785" y="106" font-size="12" font-weight="800" fill="#e0f2fe" text-anchor="middle" class="mono">REACT 19.2</text>
+      <text x="785" y="123" font-size="10.5" font-weight="700" fill="#7dd3fc" text-anchor="middle" class="mono">+ RECHARTS 3.9</text>
+
+      <!-- Leader Line & Callout 3 -->
+      <line x1="930" y1="110" x2="978" y2="110" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle cx="930" cy="110" r="3.5" fill="#38bdf8"/>
+      <rect x="978" y="79" width="184" height="62" rx="10" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.4"/>
+      <text x="992" y="100" font-size="10" font-weight="700" fill="#38bdf8" class="mono">APP LAYER</text>
+      <text x="992" y="118" font-size="13.5" font-weight="700" fill="#ffffff">React 19 + Recharts</text>
+      <text x="992" y="133" font-size="10.5" fill="#94a3b8" class="mono">Mount /src/main.tsx</text>
+    </g>
   </g>
 </svg>
